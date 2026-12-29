@@ -19,13 +19,13 @@ public struct Shift: ViewModifier {
             }
         case .up:
             VStack {
-                Spacer()
                 content
+                Spacer()
             }
         case .down:
             VStack {
-                content
                 Spacer()
+                content
             }
         case .horizontalCenter:
             HStack {
